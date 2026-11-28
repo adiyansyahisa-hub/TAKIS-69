@@ -1,0 +1,6 @@
+{
+  "name": "Materi78 AI",
+  "description": "Platform belajar interaktif berisi katalog materi lengkap dari materi78.wordpress.com yang terhubung langsung dengan Tutor Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
